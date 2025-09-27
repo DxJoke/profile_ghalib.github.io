@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Pribadi</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #dfe9f3, #ffffff);
+      color: #333;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 380px;
+      text-align: center;
+      background-color: #fff;
+      padding: 2.5rem;
+      border-radius: 16px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .container:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+    }
+
+    .profile-picture {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin: 0 auto 1.5rem auto;
+      border: 4px solid #fff;
+      box-shadow: 0 0 12px rgba(0, 0, 0, 0.2);
+    }
+
+    .profile-picture img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+    }
+
+    h1 {
+      color: #1a1a1a;
+      margin-bottom: 0.3rem;
+      font-size: 1.5rem;
+    }
+
+    p {
+      margin-top: 0;
+      color: #555;
+      font-size: 0.95rem;
+    }
+
+    .social-media {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+    }
+
+    .social-media a {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f7f7f7;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .social-media a:hover {
+      transform: scale(1.15);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .social-media img {
+      width: 24px;
+      height: 24px;
+      display: block;
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="profile-picture">
+      <img src="foto_saya.jpg" alt="Foto Saya">
+    </div>
+    <h1>Ghalib Safaraz Harimurti</h1>
+    <p>102022430041 / S1 Sistem Informasi</p>
+    <div class="social-media">
+      <a href="https://www.instagram.com/ghalibsfrz/" target="_blank">
+        <img src="instagram-new-2016-seeklogo.png" alt="Instagram">
+      </a>
+      <a href="https://github.com/DxJoke" target="_blank">
+        <img src="github-seeklogo.png" alt="Github">
+      </a>
+      <a href="https://www.linkedin.com/in/ghalibsfrz/" target="_blank">
+        <img src="linkedin-icon-seeklogo.png" alt="Linkedin">
+      </a>
+    </div>
+  </div>
+</body>
+</html>
